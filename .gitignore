@@ -15,3 +15,6 @@ venv/
 .idea/
 .DS_Store
 Thumbs.db
+
+# 本机推送指南（不入库）
+PUSH_TO_GITHUB.md
